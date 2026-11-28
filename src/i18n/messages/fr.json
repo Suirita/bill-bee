@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "title": "Bill Bee — Une gestion administrative plus sereine",
+    "description": "Créez des devis, envoyez des factures, enregistrez vos dépenses et centralisez vos documents professionnels dans un espace serein."
+  },
+  "brand": {
+    "name": "Bill Bee",
+    "mark": "B"
+  },
+  "language": {
+    "label": "Langue",
+    "en": "EN",
+    "enName": "Anglais",
+    "fr": "FR",
+    "frName": "Français",
+    "ar": "AR",
+    "arName": "Arabe"
+  },
+  "theme": {
+    "switchToLight": "Passer au mode clair",
+    "switchToDark": "Passer au mode sombre"
+  },
+  "notifications": {
+    "loginSuccess": "Connexion réussie.",
+    "signupSuccess": "Compte créé. Saisissez le code de confirmation pour continuer.",
+    "companySaved": "Les informations de l’entreprise ont été enregistrées.",
+    "profileSaved": "Le profil de l’entreprise a été enregistré.",
+    "planSelected": "Votre forfait est prêt."
+  },
+  "auth": {
+    "common": {
+      "email": "E-mail",
+      "emailPlaceholder": "vous@entreprise.com",
+      "password": "Mot de passe",
+      "confirmPassword": "Confirmer le mot de passe",
+      "forgotPassword": "Mot de passe oublié ?",
+      "termsLead": "En continuant, vous acceptez nos",
+      "terms": "Conditions d’utilisation",
+      "and": "et notre",
+      "privacy": "Politique de confidentialité"
+    },
+    "login": {
+      "eyebrow": "Ravi de vous revoir",
+      "title": "Bon retour",
+      "description": "Connectez-vous pour retrouver vos devis, factures et documents là où vous les avez laissés.",
+      "submit": "Se connecter",
+      "prompt": "Nouveau sur Bill Bee ?",
+      "alternate": "Créer un compte"
+    },
+    "forgotPassword": {
+      "eyebrow": "Récupération du compte",
+      "title": "Réinitialisez votre mot de passe",
+      "description": "Saisissez votre e-mail et nous vous enverrons un code temporaire.",
+      "submit": "Envoyer le code",
+      "sent": "Si un compte utilise cet e-mail, un code est en route.",
+      "back": "Retour à la connexion"
+    },
+    "resetPassword": {
+      "eyebrow": "Nouveau mot de passe",
+      "title": "Sécurisez votre compte",
+      "description": "Saisissez le code à six chiffres et un nouveau mot de passe conforme aux exigences.",
+      "code": "Code de réinitialisation",
+      "submit": "Mettre à jour le mot de passe",
+      "success": "Mot de passe mis à jour. Vous pouvez maintenant vous connecter."
+    },
+    "signup": {
+      "eyebrow": "Un départ plus serein",
+      "title": "Créez votre compte",
+      "description": "Créez un espace organisé pour les documents professionnels qui font avancer votre activité.",
+      "passwordHint": "Utilisez au moins 8 caractères.",
+      "passwordStrength": {
+        "showPassword": "Afficher le mot de passe",
+        "hidePassword": "Masquer le mot de passe",
+        "progressLabel": "Force du mot de passe",
+        "mustContain": "Doit contenir :",
+        "requirementMet": "Condition remplie",
+        "requirementNotMet": "Condition non remplie",
+        "status": {
+          "empty": "Saisissez un mot de passe",
+          "weak": "Mot de passe faible",
+          "fair": "Mot de passe moyen",
+          "strong": "Mot de passe fort",
+          "excellent": "Excellent mot de passe"
+        },
+        "requirements": {
+          "minLength": "Au moins 8 caractères",
+          "number": "Au moins 1 chiffre",
+          "uppercase": "Au moins 1 lettre majuscule",
+          "special": "Au moins 1 caractère spécial"
+        }
+      },
+      "completionHint": {
+        "title": "Complétez ces éléments pour continuer :",
+        "email": "Saisissez une adresse e-mail valide",
+        "password": "Respectez toutes les conditions du mot de passe",
+        "confirmation": "Vérifiez que les deux mots de passe correspondent"
+      },
+      "submit": "Créer le compte",
+      "prompt": "Vous avez déjà un compte ?",
+      "alternate": "Se connecter"
+    },
+    "verify": {
+      "eyebrow": "Une dernière étape",
+      "title": "Vérifiez votre boîte de réception",
+      "description": "Saisissez le code de confirmation à six chiffres envoyé à votre adresse e-mail.",
+      "ariaLabel": "Code de confirmation à six chiffres",
+      "status": {
+        "idle": "Saisissez les six chiffres pour continuer.",
+        "checking": "Vérification du code…",
+        "success": "Adresse e-mail confirmée. Votre espace est prêt.",
+        "error": "Ce code n’a pas pu être confirmé. Réessayez."
+      },
+      "resendPrompt": "Vous n’avez pas reçu de code ?",
+      "resendAction": "Renvoyer le code",
+      "resent": "Un nouveau code vient d’être envoyé."
+    },
+    "kyb": {
+      "eyebrow": "Informations de l’entreprise",
+      "title": "Parlez-nous de votre entreprise",
+      "description": "Ajoutez les informations légales nécessaires pour préparer votre espace Bill Bee à un usage professionnel.",
+      "companyName": "Nom de l’entreprise",
+      "companyNamePlaceholder": "Studio Acme",
+      "companyEmail": "E-mail de l’entreprise",
+      "legalId": "Identifiant légal",
+      "legalIdPlaceholder": "Numéro d’immatriculation",
+      "country": "Pays",
+      "countrySearch": "Rechercher un pays",
+      "countryEmpty": "Aucun pays trouvé",
+      "address": "Adresse de l’entreprise",
+      "addressPlaceholder": "Rue, ville et code postal",
+      "phoneNumber": "Numéro de téléphone",
+      "phonePlaceholder": "Numéro national",
+      "optional": "(facultatif)",
+      "step": "{current} / {total}",
+      "next": "Continuer",
+      "profileEyebrow": "Profil de l’entreprise",
+      "profileTitle": "Un peu plus sur votre entreprise",
+      "profileDescription": "Ces informations facultatives nous aident à mieux adapter votre espace à votre équipe.",
+      "employeeCount": {
+        "label": "Taille de l’entreprise",
+        "placeholder": "Sélectionner l’effectif",
+        "options": {
+          "micro": { "label": "Microentreprise", "range": "1–9 employés" },
+          "small": { "label": "Petite", "range": "10–49 employés" },
+          "medium": { "label": "Moyenne", "range": "50–249 employés" },
+          "large": { "label": "Grande", "range": "250+ employés" }
+        }
+      },
+      "activitySector": {
+        "label": "Secteur d’activité",
+        "placeholder": "Saisir ou choisir un secteur",
+        "options": {
+          "technology": "Technologie et logiciels",
+          "professionalServices": "Services professionnels",
+          "retail": "Commerce et e-commerce",
+          "construction": "Construction et immobilier",
+          "healthcare": "Santé et bien-être",
+          "hospitality": "Hôtellerie et restauration",
+          "manufacturing": "Industrie manufacturière",
+          "creative": "Création et médias"
+        }
+      },
+      "submit": "Continuer"
+    },
+    "plans": {
+      "eyebrow": "Choisissez votre formule",
+      "title": "Commencez avec la formule qui vous convient.",
+      "description": "Choisissez une formule pour aujourd’hui. Vous pourrez la modifier à mesure que votre activité grandit."
+    },
+    "visual": {
+      "login": {
+        "eyebrow": "Votre travail vous attend",
+        "title": "Retrouvez une journée de travail plus claire.",
+        "description": "Tout ce que vous avez organisé est exactement à sa place, prêt pour votre prochaine décision.",
+        "invoice": "Facture prête",
+        "client": "Studio North",
+        "amount": "Montant dû",
+        "status": "Statut",
+        "ready": "Prête à envoyer"
+      },
+      "signup": {
+        "eyebrow": "Configuré en quelques étapes",
+        "title": "Créez un espace serein dès le premier jour.",
+        "description": "Définissez la structure une fois, puis gardez chaque devis, facture et paiement connecté.",
+        "cardTitle": "Configuration de l’espace",
+        "cardDescription": "Tout est prêt pour votre premier document.",
+        "steps": {
+          "workspace": {
+            "title": "Espace créé",
+            "description": "Les informations de votre entreprise sont organisées."
+          },
+          "records": {
+            "title": "Documents connectés",
+            "description": "Les devis deviennent directement des factures."
+          },
+          "ready": {
+            "title": "Prêt à créer",
+            "description": "Votre premier dossier client est à un clic."
+          }
+        }
+      },
+      "kyb": {
+        "eyebrow": "Connaître votre entreprise",
+        "title": "Une base vérifiée pour chaque document.",
+        "description": "Quelques informations permettent de rattacher vos futurs devis, factures et paiements à la bonne entreprise.",
+        "cardTitle": "Vérification de l’entreprise",
+        "cardDescription": "Une configuration courte et claire de votre profil professionnel.",
+        "steps": {
+          "company": {
+            "title": "Profil de l’entreprise",
+            "description": "Nom commercial et coordonnées."
+          },
+          "identity": {
+            "title": "Identité légale",
+            "description": "Informations d’immatriculation de votre pays."
+          },
+          "review": {
+            "title": "Prêt pour vérification",
+            "description": "Un profil cohérent pour chaque document."
+          }
+        }
+      }
+    }
+  },
+  "nav": {
+    "overview": "Aperçu",
+    "workflow": "Flux",
+    "tenants": "Locataires",
+    "testimonials": "Témoignages",
+    "pricing": "Tarifs",
+    "about": "À propos",
+    "start": "Commencer"
+  },
+  "hero": {
+    "eyebrow": "Vos documents professionnels, sans les tâches répétitives",
+    "titleLead": "Allégez chaque",
+    "rotating": {
+      "invoice": "facture",
+      "quote": "devis",
+      "expense": "dépense",
+      "record": "dossier"
+    },
+    "titleTail": "au quotidien.",
+    "description": "Créez des devis, envoyez des factures, enregistrez vos dépenses et suivez les informations essentielles de votre activité dans un espace serein.",
+    "secondaryCta": "Découvrir le fonctionnement",
+    "features": {
+      "quotes": "Devis",
+      "invoices": "Factures",
+      "expenses": "Dépenses",
+      "records": "Documents professionnels"
+    },
+    "note": "Tout finit par s’additionner ✦",
+    "dashboard": {
+      "overview": "Vue d’ensemble",
+      "quotes": "Devis",
+      "invoices": "Factures",
+      "expenses": "Dépenses",
+      "openInvoices": "Factures ouvertes",
+      "paidThisMonth": "Payé ce mois-ci",
+      "recentActivity": "Activité récente",
+      "clients": {
+        "north": "Studio North",
+        "pine": "Pine & Co.",
+        "bright": "Bright Works"
+      }
+    }
+  },
+  "story": {
+    "eyebrow": "Au cœur de Bill Bee",
+    "scrollHint": "Faites défiler pour découvrir",
+    "panels": {
+      "details": {
+        "label": "Flux connecté",
+        "title": "Un parcours fluide, du premier devis au dernier paiement.",
+        "copy": "Saisissez les informations une fois, réutilisez-les dans chaque document et sachez toujours quelle est la prochaine priorité."
+      },
+      "tenants": {
+        "label": "Locataires",
+        "title": "Un espace flexible pour chaque équipe ambitieuse.",
+        "copy": "Du commerce à la création, Bill Bee fait avancer ensemble les devis, factures, dépenses et documents professionnels de chaque locataire."
+      },
+      "testimonial": {
+        "label": "Paroles de clients",
+        "title": "Moins d’administratif. Plus d’assurance avec chaque client.",
+        "copy": "Les équipes indépendantes utilisent Bill Bee pour garder une vision claire et consacrer plus de temps au travail confié par leurs clients."
+      }
+    },
+    "details": {
+      "outstanding": {
+        "title": "À encaisser",
+        "description": "Valeur des factures ouvertes pour les missions actives."
+      },
+      "paid": {
+        "title": "Payé ce mois-ci",
+        "description": "Revenus encaissés et enregistrés dans un seul espace."
+      },
+      "conversion": {
+        "title": "Conversion des devis",
+        "description": "Devis validés qui sont passés à la facturation."
+      },
+      "automated": {
+        "title": "Documents connectés",
+        "description": "Devis transformés en factures sans double saisie."
+      },
+      "records": {
+        "title": "Documents créés",
+        "description": "Documents professionnels organisés ce mois-ci."
+      },
+      "overdue": {
+        "title": "À surveiller",
+        "description": "Factures en retard prêtes pour une relance cordiale."
+      }
+    },
+    "tenants": {
+      "ariaLabel": "Logos d’entreprises populaires utilisés temporairement comme locataires",
+      "logos": {
+        "stripe": "Stripe",
+        "shopify": "Shopify",
+        "notion": "Notion",
+        "figma": "Figma",
+        "hubspot": "HubSpot",
+        "dropbox": "Dropbox",
+        "zapier": "Zapier",
+        "spotify": "Spotify"
+      }
+    },
+    "testimonial": {
+      "label": "Avis client",
+      "ariaLabel": "Exemples de témoignages clients",
+      "items": {
+        "amina": {
+          "quote": "« Nous ne consultons plus trois feuilles de calcul avant d’envoyer une facture. Toute l’équipe dispose enfin d’une réponse claire. »",
+          "initials": "AM",
+          "name": "Amina M.",
+          "role": "Responsable des opérations · Témoignage d’exemple"
+        },
+        "julien": {
+          "quote": "« Transformer un devis validé en facture ne prend que quelques instants, et la transition avec le client est enfin fluide. »",
+          "initials": "JL",
+          "name": "Julien L.",
+          "role": "Fondateur de studio · Témoignage d’exemple"
+        },
+        "sara": {
+          "quote": "« Avant de commencer ma journée, je vois ce qui est payé, en retard ou à relancer. »",
+          "initials": "SK",
+          "name": "Sara K.",
+          "role": "Consultante indépendante · Témoignage d’exemple"
+        }
+      }
+    }
+  },
+  "benefits": {
+    "eyebrow": "Pourquoi Bill Bee",
+    "title": "Moins de temps à courir après les documents. Plus de temps pour développer votre activité.",
+    "items": {
+      "source": {
+        "title": "Une source unique de vérité",
+        "copy": "Devis, factures, dépenses et dossiers clients restent connectés au lieu d’être dispersés."
+      },
+      "clarity": {
+        "title": "Une prochaine étape plus claire",
+        "copy": "Identifiez ce qui attend une validation, ce qui est en retard et ce qui a déjà été payé."
+      },
+      "work": {
+        "title": "Conçu pour le travail réel",
+        "copy": "Des flux simples font avancer l’administratif sans le transformer en projet supplémentaire."
+      }
+    }
+  },
+  "cta": {
+    "eyebrow": "Votre activité, mieux organisée",
+    "title": "Prêt à alléger un peu l’administratif ?",
+    "action": "Commencer avec Bill Bee"
+  },
+  "pricing": {
+    "eyebrow": "Tarifs simples",
+    "title": "Commencez simplement. Gardez la même sérénité en grandissant.",
+    "perMonth": "/ mois",
+    "popular": "Le plus populaire",
+    "choose": "Choisir {plan}",
+    "note": "Tarifs d’exemple pour la prévisualisation. Les conditions définitives pourront être intégrées ultérieurement.",
+    "plans": {
+      "starter": {
+        "name": "Départ",
+        "description": "Pour envoyer vos premiers devis et factures.",
+        "feature1": "5 clients",
+        "feature2": "Devis et factures",
+        "feature3": "Suivi des dépenses"
+      },
+      "studio": {
+        "name": "Studio",
+        "description": "Pour les équipes indépendantes qui souhaitent tout centraliser.",
+        "feature1": "Clients illimités",
+        "feature2": "Factures récurrentes",
+        "feature3": "Rappels de paiement",
+        "feature4": "Indicateurs d’activité"
+      },
+      "business": {
+        "name": "Entreprise",
+        "description": "Pour les structures en croissance qui ont besoin de plus de contrôle.",
+        "feature1": "Tout le forfait Studio",
+        "feature2": "5 membres d’équipe",
+        "feature3": "Circuits de validation",
+        "feature4": "Assistance prioritaire"
+      }
+    }
+  },
+  "apiErrors": {
+    "AUTH_EMAIL_ALREADY_REGISTERED": "Un compte utilise déjà cette adresse e-mail.",
+    "AUTH_EMAIL_INCORRECT": "L’adresse e-mail est incorrecte.",
+    "AUTH_PASSWORD_INCORRECT": "Le mot de passe est incorrect.",
+    "AUTH_RATE_LIMITED": "Trop de tentatives. Patientez avant de réessayer.",
+    "AUTH_SESSION_EXPIRED": "Votre session a expiré. Reconnectez-vous.",
+    "AUTH_UNAUTHENTICATED": "Connectez-vous pour continuer.",
+    "AUTH_VERIFICATION_ATTEMPTS_EXCEEDED": "Trop de codes incorrects. Demandez un nouveau code.",
+    "AUTH_VERIFICATION_CHALLENGE_INVALID": "Cette demande de confirmation n’est plus valide.",
+    "AUTH_VERIFICATION_CODE_EXPIRED": "Ce code de confirmation a expiré.",
+    "AUTH_VERIFICATION_CODE_INVALID": "Ce code de confirmation est incorrect.",
+    "COMPANY_ALREADY_EXISTS": "Votre compte appartient déjà à une entreprise.",
+    "COMPANY_EMAIL_ALREADY_EXISTS": "Cette adresse e-mail d’entreprise est déjà utilisée.",
+    "COMPANY_LEGAL_ID_ALREADY_EXISTS": "Cet identifiant légal est déjà enregistré dans ce pays.",
+    "COMPANY_NOT_FOUND": "Renseignez les informations de votre entreprise avant de continuer.",
+    "INTERNAL_ERROR": "Une erreur est survenue. Veuillez réessayer.",
+    "ONBOARDING_INVALID_STEP": "Terminez d’abord l’étape précédente.",
+    "PLAN_NOT_FOUND": "Ce forfait n’est plus disponible.",
+    "VALIDATION_INVALID_INPUT": "Vérifiez les informations saisies et réessayez."
+  },
+  "footer": {
+    "description": "Devis, factures, dépenses et documents professionnels réunis dans un espace serein.",
+    "product": "Produit",
+    "pricing": "Tarifs",
+    "getStarted": "Commencer"
+  }
+}

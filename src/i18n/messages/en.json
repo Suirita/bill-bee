@@ -1,0 +1,434 @@
+{
+  "meta": {
+    "title": "Bill Bee — Calm business paperwork",
+    "description": "Create quotes, send invoices, record expenses, and keep business records connected in one calm workspace."
+  },
+  "brand": {
+    "name": "Bill Bee",
+    "mark": "B"
+  },
+  "language": {
+    "label": "Language",
+    "en": "EN",
+    "enName": "English",
+    "fr": "FR",
+    "frName": "French",
+    "ar": "AR",
+    "arName": "Arabic"
+  },
+  "theme": {
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "notifications": {
+    "loginSuccess": "Signed in successfully.",
+    "signupSuccess": "Account created. Enter the confirmation code to continue.",
+    "companySaved": "Company details saved.",
+    "profileSaved": "Company profile saved.",
+    "planSelected": "Your plan is ready."
+  },
+  "auth": {
+    "common": {
+      "email": "Email",
+      "emailPlaceholder": "you@company.com",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "forgotPassword": "Forgot password?",
+      "termsLead": "By continuing, you agree to our",
+      "terms": "Terms of Service",
+      "and": "and",
+      "privacy": "Privacy Policy"
+    },
+    "login": {
+      "eyebrow": "Good to see you",
+      "title": "Welcome back",
+      "description": "Sign in to pick up where your quotes, invoices, and records left off.",
+      "submit": "Sign in",
+      "prompt": "New to Bill Bee?",
+      "alternate": "Create an account"
+    },
+    "forgotPassword": {
+      "eyebrow": "Account recovery",
+      "title": "Reset your password",
+      "description": "Enter your email and we’ll send a short-lived reset code.",
+      "submit": "Send reset code",
+      "sent": "If an account uses that email, a reset code is on its way.",
+      "back": "Back to sign in"
+    },
+    "resetPassword": {
+      "eyebrow": "Choose a new password",
+      "title": "Secure your account",
+      "description": "Enter the six-digit code and a new password that meets every requirement.",
+      "code": "Reset code",
+      "submit": "Update password",
+      "success": "Password updated. You can now sign in."
+    },
+    "signup": {
+      "eyebrow": "A calmer start",
+      "title": "Create your account",
+      "description": "Set up one organized place for the business records that keep your work moving.",
+      "passwordHint": "Use at least 8 characters.",
+      "passwordStrength": {
+        "showPassword": "Show password",
+        "hidePassword": "Hide password",
+        "progressLabel": "Password strength",
+        "mustContain": "Must contain:",
+        "requirementMet": "Requirement met",
+        "requirementNotMet": "Requirement not met",
+        "status": {
+          "empty": "Enter a password",
+          "weak": "Weak password",
+          "fair": "Fair password",
+          "strong": "Strong password",
+          "excellent": "Excellent password"
+        },
+        "requirements": {
+          "minLength": "At least 8 characters",
+          "number": "At least 1 number",
+          "uppercase": "At least 1 uppercase letter",
+          "special": "At least 1 special character"
+        }
+      },
+      "completionHint": {
+        "title": "Complete these items to continue:",
+        "email": "Enter a valid email address",
+        "password": "Meet all password requirements",
+        "confirmation": "Make sure both passwords match"
+      },
+      "submit": "Create account",
+      "prompt": "Already have an account?",
+      "alternate": "Sign in"
+    },
+    "verify": {
+      "eyebrow": "One last step",
+      "title": "Check your inbox",
+      "description": "Enter the six-digit confirmation code we sent to your email address.",
+      "ariaLabel": "Six-digit confirmation code",
+      "status": {
+        "idle": "Enter all six digits to continue.",
+        "checking": "Checking your code…",
+        "success": "Email confirmed. Your workspace is ready.",
+        "error": "That code could not be confirmed. Try again."
+      },
+      "resendPrompt": "Didn’t receive a code?",
+      "resendAction": "Send another code",
+      "resent": "A new code is on its way."
+    },
+    "kyb": {
+      "eyebrow": "Business details",
+      "title": "Tell us about your company",
+      "description": "Add the legal details we need to prepare your Bill Bee workspace for business use.",
+      "companyName": "Company name",
+      "companyNamePlaceholder": "Acme Studio",
+      "companyEmail": "Company email",
+      "legalId": "Legal ID",
+      "legalIdPlaceholder": "Registration number",
+      "country": "Country",
+      "countrySearch": "Search countries",
+      "countryEmpty": "No countries found",
+      "address": "Business address",
+      "addressPlaceholder": "Street, city, and postal code",
+      "phoneNumber": "Phone number",
+      "phonePlaceholder": "National number",
+      "optional": "(optional)",
+      "step": "{current} / {total}",
+      "next": "Continue",
+      "profileEyebrow": "Company profile",
+      "profileTitle": "A little more about your company",
+      "profileDescription": "These optional details help us tailor a better starting point for your team.",
+      "employeeCount": {
+        "label": "Company size",
+        "placeholder": "Select employee count",
+        "options": {
+          "micro": { "label": "Micro", "range": "1–9 employees" },
+          "small": { "label": "Small", "range": "10–49 employees" },
+          "medium": { "label": "Medium", "range": "50–249 employees" },
+          "large": { "label": "Large", "range": "250+ employees" }
+        }
+      },
+      "activitySector": {
+        "label": "Activity sector",
+        "placeholder": "Type or choose a sector",
+        "options": {
+          "technology": "Technology and software",
+          "professionalServices": "Professional services",
+          "retail": "Retail and e-commerce",
+          "construction": "Construction and real estate",
+          "healthcare": "Healthcare and wellness",
+          "hospitality": "Hospitality and food service",
+          "manufacturing": "Manufacturing",
+          "creative": "Creative and media"
+        }
+      },
+      "submit": "Continue"
+    },
+    "plans": {
+      "eyebrow": "Choose your pack",
+      "title": "Start with the fit that feels right.",
+      "description": "Pick a pack for today. You can change it as your business grows."
+    },
+    "visual": {
+      "login": {
+        "eyebrow": "Your work is waiting",
+        "title": "Step back into a clearer workday.",
+        "description": "Everything you organized is exactly where you left it, ready for the next decision.",
+        "invoice": "Invoice ready",
+        "client": "Studio North",
+        "amount": "Amount due",
+        "status": "Status",
+        "ready": "Ready to send"
+      },
+      "signup": {
+        "eyebrow": "Set up in a few steps",
+        "title": "Build your calm workspace from day one.",
+        "description": "Create the structure once, then let every quote, invoice, and payment stay connected.",
+        "cardTitle": "Workspace setup",
+        "cardDescription": "Everything is ready for your first record.",
+        "steps": {
+          "workspace": {
+            "title": "Workspace created",
+            "description": "Your business details are organized."
+          },
+          "records": {
+            "title": "Records connected",
+            "description": "Quotes can flow directly into invoices."
+          },
+          "ready": {
+            "title": "Ready to create",
+            "description": "Your first client record is one click away."
+          }
+        }
+      },
+      "kyb": {
+        "eyebrow": "Know your business",
+        "title": "A verified foundation for every record.",
+        "description": "A few company details help keep future quotes, invoices, and payments tied to the right business.",
+        "cardTitle": "Business verification",
+        "cardDescription": "A short, clear setup for your company profile.",
+        "steps": {
+          "company": {
+            "title": "Company profile",
+            "description": "Business name and contact details."
+          },
+          "identity": {
+            "title": "Legal identity",
+            "description": "Registration details for your country."
+          },
+          "review": {
+            "title": "Ready for review",
+            "description": "One consistent profile across every record."
+          }
+        }
+      }
+    }
+  },
+  "nav": {
+    "overview": "Overview",
+    "workflow": "Workflow",
+    "tenants": "Tenants",
+    "testimonials": "Stories",
+    "pricing": "Pricing",
+    "about": "About",
+    "start": "Start creating"
+  },
+  "hero": {
+    "eyebrow": "Business paperwork, minus the busywork",
+    "titleLead": "Make every",
+    "rotating": {
+      "invoice": "invoice",
+      "quote": "quote",
+      "expense": "expense",
+      "record": "record"
+    },
+    "titleTail": "feel lighter.",
+    "description": "Create quotes, send invoices, record expenses, and track the business details that matter—all in one calm workspace.",
+    "secondaryCta": "See how it works",
+    "features": {
+      "quotes": "Quotes",
+      "invoices": "Invoices",
+      "expenses": "Expenses",
+      "records": "Business records"
+    },
+    "note": "Everything adds up ✦",
+    "dashboard": {
+      "overview": "Overview",
+      "quotes": "Quotes",
+      "invoices": "Invoices",
+      "expenses": "Expenses",
+      "openInvoices": "Open invoices",
+      "paidThisMonth": "Paid this month",
+      "recentActivity": "Recent activity",
+      "clients": {
+        "north": "Studio North",
+        "pine": "Pine & Co.",
+        "bright": "Bright Works"
+      }
+    }
+  },
+  "story": {
+    "eyebrow": "Inside Bill Bee",
+    "scrollHint": "Scroll to explore",
+    "panels": {
+      "details": {
+        "label": "Connected workflow",
+        "title": "One smooth path from the first quote to the final payment.",
+        "copy": "Create information once, carry it through every document, and always know what needs your attention next."
+      },
+      "tenants": {
+        "label": "Tenants",
+        "title": "A flexible workspace for every kind of ambitious team.",
+        "copy": "From commerce to creative work, Bill Bee keeps each tenant’s quotes, invoices, expenses, and business records moving together."
+      },
+      "testimonial": {
+        "label": "Customer stories",
+        "title": "Less admin. More confidence in every client conversation.",
+        "copy": "Independent teams use Bill Bee to stay clear on the details and spend more time doing the work clients hired them for."
+      }
+    },
+    "details": {
+      "outstanding": {
+        "title": "Outstanding",
+        "description": "Open invoice value across active client work."
+      },
+      "paid": {
+        "title": "Paid this month",
+        "description": "Collected revenue recorded in one workspace."
+      },
+      "conversion": {
+        "title": "Quote conversion",
+        "description": "Approved quotes that moved into invoicing."
+      },
+      "automated": {
+        "title": "Documents connected",
+        "description": "Quotes converted into invoices without duplicate entry."
+      },
+      "records": {
+        "title": "Records created",
+        "description": "Business records kept organized this month."
+      },
+      "overdue": {
+        "title": "Needs attention",
+        "description": "Overdue invoices ready for a friendly follow-up."
+      }
+    },
+    "tenants": {
+      "ariaLabel": "Popular company logos used as temporary tenant placeholders",
+      "logos": {
+        "stripe": "Stripe",
+        "shopify": "Shopify",
+        "notion": "Notion",
+        "figma": "Figma",
+        "hubspot": "HubSpot",
+        "dropbox": "Dropbox",
+        "zapier": "Zapier",
+        "spotify": "Spotify"
+      }
+    },
+    "testimonial": {
+      "label": "Customer note",
+      "ariaLabel": "Example customer testimonials",
+      "items": {
+        "amina": {
+          "quote": "“We stopped checking three different spreadsheets before sending an invoice. The whole team now has one clear answer.”",
+          "initials": "AM",
+          "name": "Amina M.",
+          "role": "Operations lead · Example testimonial"
+        },
+        "julien": {
+          "quote": "“Turning an approved quote into an invoice takes moments, so our client handoff finally feels seamless.”",
+          "initials": "JL",
+          "name": "Julien L.",
+          "role": "Studio founder · Example testimonial"
+        },
+        "sara": {
+          "quote": "“I can see what is paid, what is late, and what needs a follow-up before I start the day.”",
+          "initials": "SK",
+          "name": "Sara K.",
+          "role": "Independent consultant · Example testimonial"
+        }
+      }
+    }
+  },
+  "benefits": {
+    "eyebrow": "Why Bill Bee",
+    "title": "Less time chasing paperwork. More time building the business.",
+    "items": {
+      "source": {
+        "title": "One source of truth",
+        "copy": "Quotes, invoices, expenses, and client records stay connected instead of scattered."
+      },
+      "clarity": {
+        "title": "A clearer next step",
+        "copy": "See what needs approval, what is overdue, and what has already been paid."
+      },
+      "work": {
+        "title": "Built for real work",
+        "copy": "Simple workflows keep the paperwork moving without turning it into another project."
+      }
+    }
+  },
+  "cta": {
+    "eyebrow": "Your business, better organized",
+    "title": "Ready to make the admin feel a little less heavy?",
+    "action": "Start with Bill Bee"
+  },
+  "pricing": {
+    "eyebrow": "Simple pricing",
+    "title": "Start small. Keep the same calm workflow as you grow.",
+    "perMonth": "/ month",
+    "popular": "Most popular",
+    "choose": "Choose {plan}",
+    "note": "Example pricing for the landing-page preview. Final billing terms can be connected later.",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "description": "For getting the first quotes and invoices out the door.",
+        "feature1": "5 clients",
+        "feature2": "Quotes and invoices",
+        "feature3": "Expense tracking"
+      },
+      "studio": {
+        "name": "Studio",
+        "description": "For independent teams that want every record connected.",
+        "feature1": "Unlimited clients",
+        "feature2": "Recurring invoices",
+        "feature3": "Payment reminders",
+        "feature4": "Business insights"
+      },
+      "business": {
+        "name": "Business",
+        "description": "For growing operations that need more people and control.",
+        "feature1": "Everything in Studio",
+        "feature2": "5 team members",
+        "feature3": "Approval workflows",
+        "feature4": "Priority support"
+      }
+    }
+  },
+  "apiErrors": {
+    "AUTH_EMAIL_ALREADY_REGISTERED": "An account already uses this email address.",
+    "AUTH_EMAIL_INCORRECT": "The email address is incorrect.",
+    "AUTH_PASSWORD_INCORRECT": "The password is incorrect.",
+    "AUTH_RATE_LIMITED": "Too many attempts. Please wait and try again.",
+    "AUTH_SESSION_EXPIRED": "Your session expired. Please sign in again.",
+    "AUTH_UNAUTHENTICATED": "Please sign in to continue.",
+    "AUTH_VERIFICATION_ATTEMPTS_EXCEEDED": "Too many incorrect codes. Request a new code.",
+    "AUTH_VERIFICATION_CHALLENGE_INVALID": "This confirmation request is no longer valid.",
+    "AUTH_VERIFICATION_CODE_EXPIRED": "This confirmation code has expired.",
+    "AUTH_VERIFICATION_CODE_INVALID": "That confirmation code is incorrect.",
+    "COMPANY_ALREADY_EXISTS": "Your account already belongs to a company.",
+    "COMPANY_EMAIL_ALREADY_EXISTS": "This company email is already in use.",
+    "COMPANY_LEGAL_ID_ALREADY_EXISTS": "This legal ID is already registered in that country.",
+    "COMPANY_NOT_FOUND": "Complete your company details before continuing.",
+    "INTERNAL_ERROR": "Something went wrong. Please try again.",
+    "ONBOARDING_INVALID_STEP": "Complete the previous setup step first.",
+    "PLAN_NOT_FOUND": "That pack is no longer available.",
+    "VALIDATION_INVALID_INPUT": "Check the information you entered and try again."
+  },
+  "footer": {
+    "description": "Quotes, invoices, expenses, and business records in one calm workspace.",
+    "product": "Product",
+    "pricing": "Pricing",
+    "getStarted": "Get started"
+  }
+}
