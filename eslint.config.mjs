@@ -6,18 +6,22 @@ const eslintConfig = defineConfig([
   ...nextVitals,
   ...nextTs,
   {
-    files: ["components/react-bits/text-animations/TextCursor.jsx"],
-    rules: {
-      "react-hooks/immutability": "off",
-      "react-hooks/refs": "off",
-    },
-  },
-  {
-    files: ["components/react-bits/micro/GlideSelect.jsx"],
+    files: ["src/components/effects/react-bits/micro/GlideSelect.jsx"],
     rules: {
       // Keep the registry source exact; it intentionally closes an open menu
       // when the disabled prop changes.
       "react-hooks/set-state-in-effect": "off",
+    },
+  },
+  {
+    files: ["src/components/effects/react-bits/micro/SwipeToast.jsx"],
+    linterOptions: {
+      reportUnusedDisableDirectives: "off",
+    },
+    rules: {
+      // Keep the registry source exact; it mirrors live props into refs so its
+      // delayed close callbacks always use the newest values.
+      "react-hooks/refs": "off",
     },
   },
   // Override default ignores of eslint-config-next.
